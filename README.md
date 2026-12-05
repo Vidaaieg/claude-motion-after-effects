@@ -1,27 +1,47 @@
-# 🎬 Claude Code بقى Motion Designer — من غير After Effects
+# 🎬 الـ Skill اللي عمل الريل ده — Claude Code بقى Motion Designer
 
 <p align="center">
+  <a href="#install"><img src="https://img.shields.io/badge/%F0%9F%93%A6%20GET%20THE%20SKILL-DOWNLOAD%20%26%20INSTALL-16A34A?style=for-the-badge" alt="نزّل الـ Skill" height="44"></a>
   <a href="#prompt"><img src="https://img.shields.io/badge/%E2%9A%A1%20GET%20THE%20PROMPT-COPY%20%26%20PASTE-F97316?style=for-the-badge" alt="خد الـ Prompt على طول" height="44"></a>
   <a href="#fill"><img src="https://img.shields.io/badge/%F0%9F%93%9D%20FILL%20YOUR%20DETAILS-NAME%20%C2%B7%20BRAND%20%C2%B7%20COLORS-2563EB?style=for-the-badge" alt="املا بياناتك" height="44"></a>
 </p>
 
-<p align="center"><b>👆 دوس على الزرار البرتقاني وهتروح للـ Prompt على طول — املا الخانات والصقه في Claude Code.</b></p>
+<p align="center"><b>👆 الزرار الأخضر عشان تسطّب الـ skill، والبرتقاني عشان الـ Prompt اللي يشغّله. املا الخانات والصقه في Claude Code.</b></p>
 
-الـ motion اللي بتشوفه في الريل ده (الـ typography اللي بتتحرك، الـ 3D، الـ dashboards، الـ particles، الـ UI) **مفيهوش ولا timeline ولا After Effects**. ده كله code كتبه Claude Code بـ **Remotion**، وبيطلع فيديو MP4 جاهز.
+الفيديو اللي شفته في الريل **مفيهوش ولا timeline ولا After Effects**. كل frame فيه code كتبه Claude Code بـ **Remotion**. والفرق ماكانش في الـ prompt، الفرق في **الـ skill**: ملف بيعلّم Claude يفكر زي motion designer.
 
-هنا هتلاقي **الـ Prompts اللي بستخدمها بالظبط**، وكل واحد معاه شرح بيعمل إيه وامتى تستخدمه، وكمان **القواعد** اللي بتخلي الـ motion شكله احترافي ومش شكل AI.
+هنا هتلاقي **الـ skill نفسه** (نفس اللي عمل الريل): ملف `SKILL.md` فيه قواعد الـ motion، ومعاه **template كامل** فيه الـ 27 scene اللي شفتهم (الـ 3D wave، الـ particles، الـ dashboard، الـ storm، والنهاية اللي الفيديو بيعيد فيها نفسه). وتحت كمان **10 Prompts** تعدّل بيهم أو تضيف scenes.
 
-> 💡 انسخ الـ Prompt زي ما هو، وغيّر بس الحاجات اللي بين `[ ]`.
+> 💡 الـ skill بيعمل الشغل التقيل، وإنت عليك الفكرة والذوق: اسم البراند، الألوان، والكلام.
 
 ---
 
-## 🔌 الأول: جهّز الأدوات (مرة واحدة)
+## 📦 جوه الريبو ده إيه
+
+| الفولدر / الملف | فيه إيه |
+|---|---|
+| `motion-after-effects/SKILL.md` | الـ skill: قواعد التوقيت والألوان والخطوط، وإزاي Claude يبدأ project ويعمل render |
+| `motion-after-effects/template/` | Remotion project جاهز: showreel طوله 42 ثانية، 1080x1920، فيه 27 scene |
+| `template/src/Showreel.tsx` | ترتيب الـ scenes وتوقيتها والـ captions، وده المكان الوحيد اللي بتعدّل فيه التوقيت |
+| `template/src/ui.tsx` | اسمك والـ initials والألوان والخطوط |
+
+---
+
+<a id="install"></a>
+
+## 🔌 الأول: جهّز الأدوات وسطّب الـ skill (مرة واحدة)
 
 1. نزّل **Node.js** (نسخة LTS) من الموقع الرسمي: https://nodejs.org
-2. نزّل **Claude Code** وافتحه في فولدر فاضي — الشرح الرسمي هنا: https://docs.claude.com/en/docs/claude-code/overview
-3. قول لـ Claude Code: *"Create a new Remotion project in this folder"* وهو هيعمل الباقي. ولو حابب تعملها بنفسك: https://www.remotion.dev/docs
+2. نزّل **Claude Code**، والشرح الرسمي هنا: https://docs.claude.com/en/docs/claude-code/overview
+3. نزّل الريبو ده: دوس على الزرار الأخضر **Code** فوق، وبعدين **Download ZIP**، وفك الضغط.
+4. انسخ فولدر `motion-after-effects` كله (هو والـ template اللي جواه) لفولدر الـ skills بتاع Claude Code:
+   - على **Mac / Linux**: جوه `~/.claude/skills/`
+   - على **Windows**: جوه `C:\Users\<اسمك>\.claude\skills\`
+   - لو الفولدر `skills` مش موجود، اعمله إنت.
+5. افتح Claude Code في فولدر فاضي واسأله: *"What skills do you have?"*، المفروض تلاقي `motion-after-effects` في القايمة. شرح الـ skills الرسمي هنا: https://docs.claude.com/en/docs/claude-code/skills
 
-> ⚠️ **Remotion** مجاني للأفراد والشركات الصغيرة، والشركات الأكبر محتاجة license. اقرا التفاصيل هنا قبل ما تستخدمه في شغل شركة: https://www.remotion.dev/license
+> ⚠️ **Remotion** مجاني للأفراد والشركات الصغيرة، والشركات الأكبر محتاجة license. اقرا التفاصيل قبل ما تستخدمه في شغل شركة: https://www.remotion.dev/license
+> 🎵 الـ template **من غير مزيكا ولا sound effects**. حط ملفاتك إنت (اللي معاك حقها) في `public/` واكتب اسمها في أول `Showreel.tsx`.
 
 ---
 
@@ -29,76 +49,67 @@
 
 ## 📝 املا بياناتك الأول (مرة واحدة بس)
 
-كل الـ Prompts اللي تحت بتستخدم نفس الخانات دي، املاها مرة وانسخ.
+الـ Prompt الشامل وكل الـ Prompts اللي تحت بيستخدموا نفس الخانات دي، املاها مرة وانسخ.
 
 | الخانة | تكتب فيها إيه | مثال |
 |---|---|---|
-| `[YOUR NAME]` | اسمك أو اسم صفحتك | Steven Tawfik |
-| `[BRAND NAME]` | اسم البراند أو المنتج اللي الفيديو عنه | Serenoil |
-| `[CONTENT TYPE]` | مجالك / نوع البيزنس | زيوت طبيعية، كافيه، كورس AI |
+| `[YOUR NAME]` | اسمك أو اسم صفحتك (بيظهر في ركن كل scene) | Ahmed Samir |
+| `[INITIALS]` | أول حرفين من اسمك أو البراند (للوجو) | AS |
+| `[BRAND NAME]` | اسم البراند أو المنتج اللي الفيديو عنه | Bean Bar |
+| `[CONTENT TYPE]` | مجالك / نوع البيزنس | كافيه، متجر أونلاين، كورس AI |
 | `[AUDIENCE]` | مين هيتفرج | أصحاب البيزنس في مصر |
 | `[LANGUAGE]` | لغة الكلام اللي على الشاشة | Egyptian Arabic + English tech words |
 | `[COLOR 1]` | اللون الأساسي (HEX) | #FF5E1A |
 | `[COLOR 2]` | اللون التاني (HEX) | #1F3BFF |
-| `[VIDEO LENGTH]` | طول الفيديو بالثواني | 15 |
+| `[VIDEO LENGTH]` | طول الفيديو بالثواني | 30 |
 | `[FORMAT]` | المقاس | 1080x1920 (Reel) أو 1920x1080 (YouTube) |
-| `[MAIN TEXT]` | الجملة الكبيرة اللي هتظهر (العنوان) | CLAUDE. motion designer |
+| `[MAIN TEXT]` | الجملة الكبيرة اللي هتظهر (العنوان) | BEAN BAR. fresh every morning |
 | `[NUMBER]` | رقم عايز تبيّنه في الـ dashboard | +312% |
+| `[TOP LINE]` | السطر اللي ثابت فوق طول الفيديو | Claude Code بقى motion designer |
+| `[KEYWORD]` | الكلمة اللي الناس تكتبها في الكومنتات في آخر الفيديو | موشن |
 
 <a id="prompt"></a>
 
 ### ⚡ Prompt واحد شامل — املا والصق
 
-املا الخانات والصق الـ Prompt ده في Claude Code جوه فولدر الـ Remotion project:
+بعد ما تسطّب الـ skill، افتح Claude Code في فولدر فاضي والصق ده:
 
 ```
+Use the motion-after-effects skill to make me a motion showreel.
+
 Here are my details:
-- Name: [YOUR NAME]
-- Brand: [BRAND NAME]
+- Name (corner label): [YOUR NAME]
+- Initials (brand mark): [INITIALS]
+- Brand / product: [BRAND NAME]
 - Niche: [CONTENT TYPE]
 - Audience: [AUDIENCE]
 - On-screen language: [LANGUAGE]
-- Colors: [COLOR 1] and [COLOR 2] (plus near-black #05060B and light grey #E6EDF3)
-- Length: [VIDEO LENGTH] seconds, format [FORMAT], 30 fps
+- Colors: [COLOR 1] and [COLOR 2]
+- Length: about [VIDEO LENGTH] seconds, format [FORMAT], 30 fps
 - Title text: [MAIN TEXT]
 - Hero number: [NUMBER]
+- Fixed top line: [TOP LINE]
+- Comment keyword for the last scene: [KEYWORD]
 
-Build a motion-design showreel in Remotion that looks like it was made in After Effects.
-Draw every scene in code (SVG + CSS). No stock footage, no images.
-
-Scenes (one idea each, 40-60 frames, hard cuts):
-1. Dark dot grid, a small glowing spark stretches into a full-width scan line.
-2. Kinetic title: the letters of [MAIN TEXT] slide up out of a mask, staggered 2 frames each.
-3. Isometric 3D wave: a 15x15 grid of prisms whose heights follow a moving sine wave, colored from [COLOR 1] to pink, with a glass orb floating on top.
-4. One big word punches in, then outlined words scroll in opposite directions on [COLOR 2], then a [COLOR 1] wipe.
-5. Dashboard: a counter rolls up to [NUMBER], a donut fills, 12 bars grow one by one, a line draws over them.
-6. Particles stream in, form a ring, then burst into radial streaks (use Remotion's random(seed) so it is deterministic).
-7. Product UI card: toggles flip, a cursor glides in and clicks a button that turns into "Done".
-8. Metaballs: blobs orbit and merge into one (SVG goo filter).
-9. Logo sting with [BRAND NAME].
-
-Style rules:
-- Fast in, long hold: moves take 8-14 frames, then the scene holds and keeps breathing.
-- Easing: Easing.bezier(0.22, 1, 0.36, 1). Pops: spring damping 13, stiffness 170, mass 0.7.
-- Stagger everything by 2 frames. Never animate everything at once.
-- Alternate dark, loud and light backgrounds so every cut is visible.
-- Huge bold headlines (Space Grotesk 700, tight letter-spacing), small uppercase mono labels in the 4 corners of every scene.
-- Keep all timings in one array at the top of the file so I can re-time it later.
-
-When done: run the typecheck, render 4 still frames so I can review the look, and wait for my OK before rendering the full MP4.
+Steps:
+1. Copy the skill's template into this folder and run npm install.
+2. Put my name, initials and colors in the brand settings, and my texts in the scenes.
+3. Keep only the scenes that fit about [VIDEO LENGTH] seconds, and keep the style rules from the skill.
+4. Rewrite the captions in [LANGUAGE] for my brand.
+5. Run the typecheck, render 5 still frames, show them to me, and wait for my OK before rendering the full MP4.
 ```
 
-**بيعمل إيه؟** بيعملك showreel كامل بـ 9 scenes بنفس ستايل الريل، بألوانك واسم البراند بتاعك. وبيوريك صور الأول قبل ما يعمل render للفيديو كله، عشان ما تضيعش وقت.
+**بيعمل إيه؟** Claude بياخد الـ template بتاع الـ skill ويحط عليه اسمك وألوانك وكلامك، ويقص الفيديو على الطول اللي إنت عايزه. وبيوريك صور الأول قبل ما يعمل render للفيديو كله، عشان ما تضيعش وقت.
 
 ---
 
 ## 💬 الـ Prompts خطوة بخطوة
 
-لو عايز تبني scene scene وتتحكم في كل واحدة، استخدم دول بالترتيب.
+بعد ما تسطّب الـ skill، دول Prompts تعدّل بيها أو تضيف scenes جديدة. وتقدر تستخدمهم كمان من غير الـ skill لو بتبني من الصفر.
 
-## 🎬 1. الـ Showreel على لابتوب (نفس الريل)
+## 🎬 1. اعرض الـ scenes على لابتوب
 
-لما تكون عملت الـ scenes وعايز تعرضها على لابتوب على مكتب لامع زي الريل.
+الـ template بيعرض الـ scenes قدام الكاميرا على طول (front view). لو عايز شكل تاني: لابتوب على مكتب لامع.
 
 ```
 Put my scenes on a laptop screen inside a [FORMAT] video.
@@ -110,8 +121,8 @@ Keep a fixed line of text at the top the whole video: "[MAIN TEXT]".
 Hard cut between scenes with a short whoosh sound 3 frames before each cut.
 ```
 
-**بيعمل إيه؟** ده الشكل اللي في الريل بالظبط: الشاشة بتنور على المكتب بلون كل scene.
-**نصيحة:** لو عايز الشاشات قدام الكاميرا على طول من غير لابتوب، قوله: *"front view, no laptop, each scene appears as a flat screen panel with a quick scale-up and a white flash"*.
+**بيعمل إيه؟** بيحط الـ scenes على شاشة لابتوب، والشاشة بتنور على المكتب بلون كل scene.
+**نصيحة:** لو عايز ترجع للـ front view اللي في الريل، قوله: *"go back to the front view from the template"*.
 
 ---
 
@@ -256,10 +267,10 @@ Motion rules for everything you make in this project:
 ## 🇪🇬 تقدر تكتبله بالمصري كمان
 
 ```
-اعملي فيديو motion بـ Remotion للبراند بتاعي [اسم البراند]، طوله [عدد الثواني] ثانية ومقاسه ريل.
-عايز 9 مشاهد: عنوان حروفه بتطلع واحد ورا التاني، موجة 3D، أرقام بتجري لحد [الرقم]،
-particles بتعمل دايرة وبعدين تنفجر، كارت app والكيرسر بيدوس عليه، ولوجو في الآخر.
-الألوان [اللون الأول] و [اللون التاني]. خلي الحركة سريعة وبعدين تقف، زي After Effects.
+استخدم الـ skill اللي اسمه motion-after-effects واعملي showreel للبراند بتاعي [اسم البراند].
+اسمي [اسمك]، والألوان [اللون الأول] و [اللون التاني]، والطول حوالي [عدد الثواني] ثانية، مقاس ريل.
+عايز العنوان يبقى [العنوان]، والرقم اللي في الـ dashboard يبقى [الرقم].
+اكتب الكلام اللي على الشاشة بالمصري، وخلي الكلمات التقنية بالإنجليزي.
 وريني صور الأول قبل ما تعمل render.
 ```
 
@@ -267,22 +278,22 @@ particles بتعمل دايرة وبعدين تنفجر، كارت app والك�
 
 ## ⚠️ نصايح مهمة
 
-- **اطلب صور الأول (stills)** قبل الـ render الكامل. الصورة بتاخد ثواني والـ render بياخد دقايق.
-- **ما تطلبش كل حاجة مرة واحدة.** ابدأ بـ scene أو اتنين، ولما يعجبوك كمّل.
+- **اطلب صور الأول (stills)** قبل الـ render الكامل. الصورة بتاخد ثواني، والـ render بياخد دقايق.
+- **ابدأ بتغيير الألوان والكلام بس.** لما يعجبك الشكل، ابدأ شيل أو زوّد scenes.
+- **المزيكا:** استخدم مزيكا معاك حقها، أو من مكتبة مجانية زي مكتبة YouTube Audio Library.
+- **الأرقام اللي في الـ dashboard** خليها حقيقية لو هتنزل الفيديو كنتايج لبيزنس، ما تحطش أرقام مش حقيقية.
 - **راجع الـ license** بتاع Remotion لو هتستخدمه في شغل شركة (الرابط فوق).
-- **الأرقام اللي في الـ dashboard** خليها حقيقية لو هتنزل الفيديو كـ نتايج لبيزنس، ما تحطش أرقام مش حقيقية.
-- **الصوت:** بعد الـ render اتأكد إن الصوت حوالي -14 LUFS، عشان ما يطلعش واطي جنب باقي الريلز.
 
 ## 🚀 الخلاصة
 
 | قبل | بعد |
 |---|---|
-| تتعلم After Effects شهور | تكتب Prompt بالكلام |
+| تتعلم After Effects شهور | تسطّب skill وتكتب Prompt |
+| "اعملي فيديو motion حلو" يطلّع slop | الـ skill فيه قواعد motion designer حقيقي |
 | تدفع لـ motion designer على كل فيديو | تعمل الـ motion بنفسك في ساعة |
 | كل تعديل يعني تبدأ من الأول | تغيّر رقم أو لون في سطر واحد |
-| شكل "AI" بطيء ومتساوي | قواعد بتخليه سريع ويقف زي المحترفين |
 
 ---
-لو استفدت، تابعني عشان فيه Prompts وأتمتة أكتر جاية 🔥
+لو استفدت، تابعني عشان فيه Skills وأتمتة أكتر جاية 🔥
 
 **Steven Ayman — Vida AI**
